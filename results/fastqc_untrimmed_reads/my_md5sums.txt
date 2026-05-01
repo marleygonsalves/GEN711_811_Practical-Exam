@@ -1,0 +1,3 @@
+30c48309ec61574e29ffaa9887cd39b7  /home/users/mgg1026/GEN711_811_Practical-Exam/analysis/untrimmed_fastq/WELMw0518231_S614_L002_R1_001.fastq.gz
+e8c4595903660d7db69192a96d8cdf45  /home/users/mgg1026/GEN711_811_Practical-Exam/analysis/untrimmed_fastq/WELMw0518231_S614_L002_R2_001.fastq.gz
+Marley Gonsalves
